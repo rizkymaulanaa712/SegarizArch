@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="SEGARIZ ARCH - Studio Arsitektur & Desain Premium yang menciptakan mahakarya arsitektur abadi">
+    <meta name="keywords" content="arsitektur, desain, desain interior, arsitektur lanskap, Jakarta">
+    <title>SEGARIZ ARCH - Studio Arsitektur & Desain Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Raleway:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="logo-preloader">SEGARIZ</div>
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="logo">
+                <span class="logo-text">SEGARIZ</span>
+                <span class="logo-subtext">ARCH</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#portfolio-independent" class="nav-link">Proyek Independen</a></li>
+                <li><a href="#portfolio-academic" class="nav-link">Proyek Akademik</a></li>
+                <li><a href="#services" class="nav-link">Layanan</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <div class="hero-frame hero-frame--tl"></div>
+            <div class="hero-frame hero-frame--tr"></div>
+            <div class="hero-frame hero-frame--bl"></div>
+            <div class="hero-frame hero-frame--br"></div>
+            <div class="hero-accent-left"></div>
+            <div class="hero-accent-right"></div>
+        </div>
+
+        <div class="hero-sidebar-left">
+            <div class="hero-sidebar-text">Jakarta Selatan, Indonesia</div>
+            <div class="hero-sidebar-line"></div>
+            <div class="hero-sidebar-text">Est. 2022</div>
+        </div>
+
+        <div class="hero-sidebar-right">
+            <div class="hero-sidebar-text">Arsitektur</div>
+            <div class="hero-sidebar-line"></div>
+            <div class="hero-sidebar-text">Interior · Lanskap</div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-label">
+                    <span class="hero-label-line"></span>
+                    Studio Arsitektur &amp; Desain
+                    <span class="hero-label-line"></span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line title-line--light">Setiap Garis</span>
+                    <span class="title-line title-line--gold">Dirancang dengan Tujuan</span>
+                </h1>
+                <div class="hero-ornament">
+                    <span class="hero-ornament-line"></span>
+                    <span class="hero-ornament-diamond"></span>
+                    <span class="hero-ornament-line"></span>
+                </div>
+                <p class="hero-description">Arsitektur yang lahir dari kebutuhan, tumbuh
+                    menjadi solusi.</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio-independent" class="btn btn-primary">Lihat Proyek</a>
+                    <a href="#contact" class="btn btn-secondary">Mulai Proyek</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <span>Gulir</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <div class="portfolio-divider"></div>
+
+    <!-- About -->
+    <section id="about" class="about-section">
+        <div class="about-section-inner">
+            <!-- Decorative vertical text -->
+            <div class="about-vert-text">Founder</div>
+
+            <div class="container">
+                <!-- Top eyebrow -->
+                <div class="about-eyebrow" data-animate>
+                    <span class="eyebrow-line"></span>
+                    <span class="eyebrow-label">Founder</span>
+                    <span class="eyebrow-line"></span>
+                </div>
+
+                <div class="about-founder-layout">
+
+                    <div class="founder-portrait-col" data-animate>
+                        <div class="portrait-stage">
+
+                            <div class="portrait-bracket portrait-bracket--tl"></div>
+                            <div class="portrait-bracket portrait-bracket--tr"></div>
+                            <div class="portrait-bracket portrait-bracket--bl"></div>
+                            <div class="portrait-bracket portrait-bracket--br"></div>
+
+                            <div class="portrait-frame">
+                                <picture>
+                                    <source srcset="media/Foto Profile.webp" type="image/webp">
+                                    <img src="media/Foto Profile.jpeg" alt="Rizky Maulana - Arsitek Utama"
+                                        decoding="async"
+                                        onerror="this.closest('picture').style.display='none'; this.closest('.portrait-frame').querySelector('.image-fallback').style.display='flex';">
+                                </picture>
+                                <div class="image-fallback" style="display: none;">
+                                    <div class="fallback-icon">👤</div>
+                                    <div class="fallback-text">Rizky Maulana</div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+
+
+                        <div class="founder-signature">
+                            <div class="sig-name">Rizky Maulana</div>
+                            <div class="sig-role">DESIGNER ARCHITECTURE</div>
+                        </div>
+                    </div>
+
+                    <div class="about-col-divider" aria-hidden="true"></div>
+
+                    <div class="founder-content-col" data-animate>
+                        <div class="founder-name-display">
+                            <h2 class="founder-display-name">Tentang<br><em>SEGARIZ</em></h2>
+                        </div>
+
+                        <div class="founder-divider">
+                            <span class="divider-ornament">✦</span>
+                        </div>
+
+                        <div class="founder-bio">
+                            <p class="founder-bio-body">
+                                SEGARIZ lahir dari keyakinan bahwa arsitektur
+                                bukan sekadar membangun ruang, melainkan
+                                merancang solusi yang menjawab kebutuhan,
+                                membentuk pengalaman, dan menghadirkan
+                                makna bagi setiap penggunanya.
+                            </p>
+                        </div>
+
+
+                        <div class="founder-credentials founder-credentials--single">
+                            <div class="founder-cred-card">
+                                <div class="cred-card-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.5">
+                                        <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                        <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                                    </svg>
+                                </div>
+                                <div class="cred-card-body">
+                                    <div class="cred-card-label">Pendidikan</div>
+                                    <div class="cred-card-value">BINUS University
+                                        Bachelor of Architecture (S.Ars.)</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="founder-cta">
+                            <a href="#contact" class="btn btn-primary">Bekerja Sama dengan Kami</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Independent projects -->
+    <section id="portfolio-independent" class="portfolio-section portfolio-independent-section">
+        <div class="container-fluid">
+            <div class="portfolio-header" data-animate>
+                <div class="portfolio-header-left">
+                    <div class="section-label">Karya Independen</div>
+                    <h2 class="section-title">Proyek Independen Pilihan</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="portfolio-header-right-block">
+                    <p class="section-description" style="max-width:380px">Setiap proyek adalah studi mendalam tentang
+                        kebutuhan klien, konteks lokasi, dan solusi arsitektur yang dibuat khusus.</p>
+                    <div class="portfolio-filter-tags">
+                        <button class="filter-tag active" data-filter="all">Semua</button>
+                        <button class="filter-tag" data-filter="Design and Build">Desain & Bangun</button>
+                        <button class="filter-tag" data-filter="Design Interior">Interior</button>
+                        <button class="filter-tag" data-filter="Maintenance">Perawatan</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-scroll-wrapper">
+                <button class="portfolio-nav prev" id="independentPrev" aria-label="Sebelumnya">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+
+                <div class="portfolio-horizontal-scroll" id="independentScroll">
+                    <div class="portfolio-horizontal-grid" id="portfolioIndependentGrid"></div>
+                </div>
+
+                <button class="portfolio-nav next" id="independentNext" aria-label="Berikutnya">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+            <div class="portfolio-scroll-progress">
+                <div class="portfolio-scroll-progress-bar" id="independentProgress"></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="portfolio-divider"></div>
+
+    <!-- Academic projects -->
+    <section id="portfolio-academic" class="portfolio-section portfolio-academic-section">
+        <div class="container-fluid">
+            <div class="portfolio-header" data-animate>
+                <div class="portfolio-header-left">
+                    <div class="section-label">Karya Akademik</div>
+                    <h2 class="section-title">Proyek Akademik Pilihan</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <p class="section-description" style="max-width:380px">Pencapaian akademik yang inovatif dan berkualitas
+                    tinggi di bidang arsitektur dan desain.</p>
+            </div>
+
+            <div class="portfolio-scroll-wrapper">
+                <button class="portfolio-nav prev" id="academicPrev" aria-label="Sebelumnya">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+
+                <div class="portfolio-horizontal-scroll" id="academicScroll">
+                    <div class="portfolio-horizontal-grid" id="portfolioAcademicGrid"></div>
+                </div>
+
+                <button class="portfolio-nav next" id="academicNext" aria-label="Berikutnya">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+            <div class="portfolio-scroll-progress">
+                <div class="portfolio-scroll-progress-bar" id="academicProgress"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Services -->
+    <section id="services" class="services-section">
+        <div class="container-fluid">
+            <div class="services-header" data-animate>
+                <div class="services-header-left">
+                    <div class="section-label">Layanan Kami</div>
+                    <h2 class="section-title">Apa yang<br>Kami Lakukan</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="services-header-right">
+                    <p class="section-description">Kami menyediakan layanan arsitektur dan
+                        desain yang mendampingi setiap tahapan
+                        proyek, mulai dari perencanaan hingga
+                        pelaksanaan.
+                    </p>
+                    <a href="#contact" class="services-cta-inline">Konsultasikan Proyek Anda <span
+                            class="arrow-pill">→</span></a>
+                </div>
+            </div>
+
+            <!-- Process Flow -->
+            <div class="process-flow" data-animate>
+                <div class="process-step">
+                    <div class="process-num">01</div>
+                    <div class="process-body">
+                        <strong>Brief & Discovery</strong>
+                        <span>Kami mendengarkan visi, kebutuhan, dan anggaran Anda secara mendalam</span>
+                    </div>
+                </div>
+                <div class="process-connector">→</div>
+                <div class="process-step">
+                    <div class="process-num">02</div>
+                    <div class="process-body">
+                        <strong>Concept Design</strong>
+                        <span>Konsep desain awal disajikan dalam bentuk 3D dan sketsa arsitektural</span>
+                    </div>
+                </div>
+                <div class="process-connector">→</div>
+                <div class="process-step">
+                    <div class="process-num">03</div>
+                    <div class="process-body">
+                        <strong>Development</strong>
+                        <span>Desain dikembangkan menuju gambar kerja dan spesifikasi teknis lengkap</span>
+                    </div>
+                </div>
+                <div class="process-connector">→</div>
+                <div class="process-step">
+                    <div class="process-num">04</div>
+                    <div class="process-body">
+                        <strong>Delivery</strong>
+                        <span>Pengawasan konstruksi dan serah terima proyek sesuai standar kualitas</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-scroll-wrapper">
+                <button class="portfolio-nav prev" id="servicesPrev" aria-label="Sebelumnya">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+
+                <div class="portfolio-horizontal-scroll" id="servicesScroll">
+                    <div class="portfolio-horizontal-grid" id="servicesGrid">
+
+                        <!-- Service Card 1 -->
+                        <div class="service-card-horizontal" data-animate>
+                            <div class="service-number">01</div>
+                            <div class="service-icon">
+                                <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                    <rect x="10" y="15" width="40" height="35" stroke="#C9A96E" stroke-width="2" />
+                                    <line x1="10" y1="25" x2="50" y2="25" stroke="#C9A96E" stroke-width="2" />
+                                    <line x1="30" y1="15" x2="30" y2="50" stroke="#C9A96E" stroke-width="2" />
+                                </svg>
+                            </div>
+                            <h3 class="service-title">Desain Arsitektur</h3>
+                            <p class="service-description">Dari rumah tinggal hingga bangunan komersial, kami merancang
+                                dengan mempertimbangkan fungsi, estetika, dan konteks lingkungan secara bersamaan.</p>
+                            <ul class="service-features">
+                                <li>Pengembangan Konsep</li>
+                                <li>Gambar Kerja Lengkap (DED)</li>
+                                <li>Dokumen Perizinan (IMB/PBG)</li>
+                            </ul>
+                            <a href="https://wa.me/6285714373007?text=Halo%20SEGARIZ%20ARCH,%20saya%20tertarik%20dengan%20layanan%20Desain%20Arsitektur"
+                                target="_blank" class="service-card-cta">Tanya Lebih Lanjut →</a>
+                        </div>
+
+                        <!-- Service Card 2 -->
+                        <div class="service-card-horizontal" data-animate>
+                            <div class="service-number">02</div>
+                            <div class="service-icon">
+                                <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                    <circle cx="30" cy="30" r="20" stroke="#C9A96E" stroke-width="2" />
+                                    <path d="M30 10 L30 50 M10 30 L50 30" stroke="#C9A96E" stroke-width="2" />
+                                </svg>
+                            </div>
+                            <h3 class="service-title">Desain Interior</h3>
+                            <p class="service-description">Ruang dalam yang merefleksikan kepribadian Anda. Kami
+                                mendesain setiap sudut dengan material premium, pencahayaan tepat, dan proporsi yang
+                                menyenangkan.</p>
+                            <ul class="service-features">
+                                <li>Tata Ruang & Sirkulasi</li>
+                                <li>Pemilihan Material & Furnitur</li>
+                                <li>Furnitur Custom & Built-in</li>
+                            </ul>
+                            <a href="https://wa.me/6285714373007?text=Halo%20SEGARIZ%20ARCH,%20saya%20tertarik%20dengan%20layanan%20Desain%20Interior"
+                                target="_blank" class="service-card-cta">Tanya Lebih Lanjut →</a>
+                        </div>
+
+                        <!-- Service Card 3 -->
+                        <div class="service-card-horizontal" data-animate>
+                            <div class="service-number">03</div>
+                            <div class="service-icon">
+                                <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                    <path d="M10 40 Q20 25 30 40 T50 40" stroke="#C9A96E" stroke-width="2"
+                                        fill="none" />
+                                    <circle cx="20" cy="30" r="3" fill="#C9A96E" />
+                                    <circle cx="40" cy="30" r="3" fill="#C9A96E" />
+                                </svg>
+                            </div>
+                            <h3 class="service-title">Desain Lanskap</h3>
+                            <p class="service-description">Ruang luar yang selaras dengan bangunan dan alam sekitarnya:
+                                taman, area outdoor, dan ruang hijau yang memberi ketenangan dan nilai tambah properti.
+                            </p>
+                            <ul class="service-features">
+                                <li>Desain Taman & Hardscape</li>
+                                <li>Area Outdoor Living</li>
+                                <li>Lanskap Berkelanjutan</li>
+                            </ul>
+                            <a href="https://wa.me/6285714373007?text=Halo%20SEGARIZ%20ARCH,%20saya%20tertarik%20dengan%20layanan%20Desain%20Lanskap"
+                                target="_blank" class="service-card-cta">Tanya Lebih Lanjut →</a>
+                        </div>
+
+                        <!-- Service Card 4 -->
+                        <div class="service-card-horizontal" data-animate>
+                            <div class="service-number">04</div>
+                            <div class="service-icon">
+                                <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                    <rect x="15" y="15" width="30" height="30" stroke="#C9A96E" stroke-width="2" />
+                                    <line x1="15" y1="25" x2="45" y2="25" stroke="#C9A96E" stroke-width="1" />
+                                    <line x1="15" y1="35" x2="45" y2="35" stroke="#C9A96E" stroke-width="1" />
+                                </svg>
+                            </div>
+                            <h3 class="service-title">3D Visualisasi</h3>
+                            <p class="service-description">Lihat proyek Anda sebelum dibangun lewat rendering fotorealistis
+                                dan virtual walkthrough yang membantu pengambilan keputusan desain secara akurat.</p>
+                            <ul class="service-features">
+                                <li>3D Modeling & Rendering</li>
+                                <li>Virtual Walkthrough</li>
+                                <li>Animasi & Presentasi</li>
+                            </ul>
+                            <a href="https://wa.me/6285714373007?text=Halo%20SEGARIZ%20ARCH,%20saya%20tertarik%20dengan%20layanan%203D%20Visualisasi"
+                                target="_blank" class="service-card-cta">Tanya Lebih Lanjut →</a>
+                        </div>
+
+                        <!-- Service Card 5 -->
+                        <div class="service-card-horizontal" data-animate>
+                            <div class="service-number">05</div>
+                            <div class="service-icon">
+                                <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                    <path d="M20 40 L30 20 L40 40 Z" stroke="#C9A96E" stroke-width="2" fill="none" />
+                                    <circle cx="30" cy="30" r="15" stroke="#C9A96E" stroke-width="2" />
+                                </svg>
+                            </div>
+                            <h3 class="service-title">Manajemen Proyek</h3>
+                            <p class="service-description">Pengawasan konstruksi end-to-end. Kami memastikan proyek
+                                selesai tepat waktu, sesuai anggaran, dan memenuhi standar kualitas yang dijanjikan.</p>
+                            <ul class="service-features">
+                                <li>Pengawasan Konstruksi</li>
+                                <li>Manajemen Anggaran</li>
+                                <li>Quality Control & Serah Terima</li>
+                            </ul>
+                            <a href="https://wa.me/6285714373007?text=Halo%20SEGARIZ%20ARCH,%20saya%20tertarik%20dengan%20layanan%20Manajemen%20Proyek"
+                                target="_blank" class="service-card-cta">Tanya Lebih Lanjut →</a>
+                        </div>
+
+                        <!-- Service Card 6 -->
+                        <div class="service-card-horizontal" data-animate>
+                            <div class="service-number">06</div>
+                            <div class="service-icon">
+                                <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                    <circle cx="30" cy="25" r="10" stroke="#C9A96E" stroke-width="2" />
+                                    <path d="M20 35 Q30 45 40 35" stroke="#C9A96E" stroke-width="2" fill="none" />
+                                    <path d="M15 45 L45 45" stroke="#C9A96E" stroke-width="2" />
+                                </svg>
+                            </div>
+                            <h3 class="service-title">Desain Berkelanjutan</h3>
+                            <p class="service-description">Arsitektur ramah lingkungan yang mengurangi jejak karbon
+                                tanpa mengorbankan kenyamanan dan keindahan, karena masa depan dimulai dari desain hari
+                                ini.</p>
+                            <ul class="service-features">
+                                <li>Green Building Strategy</li>
+                                <li>Passive Cooling & Ventilasi</li>
+                                <li>Material Sustainable</li>
+                            </ul>
+                            <a href="https://wa.me/6285714373007?text=Halo%20SEGARIZ%20ARCH,%20saya%20tertarik%20dengan%20Desain%20Berkelanjutan"
+                                target="_blank" class="service-card-cta">Tanya Lebih Lanjut →</a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <button class="portfolio-nav next" id="servicesNext" aria-label="Berikutnya">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project detail panel (desktop) -->
+    <div class="project-detail-backdrop" id="projectDetailBackdrop"></div>
+    <div class="project-detail-panel" id="projectDetailPanel">
+
+        <div class="panel-header">
+            <div class="panel-header-left">
+                <div class="panel-brand">
+                    <span class="panel-brand-text">SEGARIZ</span>
+                    <span class="panel-brand-subtext">ARCH</span>
+                </div>
+                <div class="panel-header-info">
+                    <span class="panel-header-category" id="headerCategory"></span>
+                    <h2 class="panel-header-title" id="headerTitle"></h2>
+                </div>
+            </div>
+            <div class="panel-header-right">
+                <div class="panel-counter">
+                    <span id="currentImage">1</span> / <span id="totalImages">1</span>
+                </div>
+                <button class="panel-close" id="panelClose">×</button>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="panel-content">
+            <div class="panel-layout">
+
+                <div class="panel-gallery">
+                    <div class="panel-main-display">
+                        <button class="panel-image-nav prev" id="panelPrev">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M15 18L9 12L15 6" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <img id="panelMainImage" src="" alt="">
+                        <button class="panel-image-nav next" id="panelNext">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M9 18L15 12L9 6" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="panel-thumbnails-grid" id="panelThumbnails"></div>
+                </div>
+
+                <div class="panel-info">
+                    <div class="panel-info-section">
+                        <div class="panel-info-label">Ringkasan Studi Kasus</div>
+                        <h1 class="panel-project-title"></h1>
+                    </div>
+                    <div class="panel-info-section">
+                        <div class="panel-info-label">Detail Proyek</div>
+                        <div class="panel-meta-grid">
+                            <div class="panel-meta-item">
+                                <div class="panel-meta-label">📍 Lokasi</div>
+                                <div class="panel-meta-value"></div>
+                            </div>
+                            <div class="panel-meta-item">
+                                <div class="panel-meta-label">📅 Tahun</div>
+                                <div class="panel-meta-value"></div>
+                            </div>
+                            <div class="panel-meta-item">
+                                <div class="panel-meta-label">🏗️ Kategori</div>
+                                <div class="panel-meta-value"></div>
+                            </div>
+                            <div class="panel-meta-item">
+                                <div class="panel-meta-label">🖼️ Galeri</div>
+                                <div class="panel-meta-value"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel-info-section">
+                        <div class="panel-info-label">Deskripsi</div>
+                        <p class="panel-description-text"></p>
+                    </div>
+                    <div class="panel-actions">
+                        <a href="https://wa.me/6285714373007?text=Halo%20SEGARIZ%20ARCH,%20saya%20tertarik%20dengan%20proyek%20ini%20dan%20ingin%20konsultasi"
+                            target="_blank" rel="noopener" class="panel-wa-cta">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                            </svg>
+                            Diskusikan Proyek Serupa
+                        </a>
+                        <button class="panel-action-btn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path
+                                    d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"
+                                    stroke-width="2" />
+                            </svg>
+                            Bagikan
+                        </button>
+                    </div>
+                    <div class="panel-keyboard-hints">
+                        <p>Navigasi: <kbd>←</kbd> <kbd>→</kbd> | Tutup: <kbd>ESC</kbd> | Layar Penuh: <kbd>F</kbd></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section">
+        <!-- Background number watermark -->
+        <div class="contact-bg-text">KONTAK</div>
+
+        <div class="container">
+
+            <div class="contact-header" data-animate>
+                <div class="about-eyebrow">
+                    <span class="eyebrow-line"></span>
+                    <span class="eyebrow-label">Get in Touch</span>
+                    <span class="eyebrow-line"></span>
+                </div>
+                <h2 class="contact-headline">Siap Wujudkan<br><em>Visi Anda?</em></h2>
+                <p class="contact-subtext">Ceritakan proyek Anda dan kami akan bantu
+                    mewujudkannya dari konsep hingga serah terima kunci.</p>
+                <div class="contact-trust-row">
+                    <div class="contact-trust-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                        <span>Responsif</span>
+                    </div>
+                    <div class="contact-trust-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                        <span>Estimasi biaya transparan</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-info-panel" data-animate>
+
+
+                    <div class="contact-items-list">
+                        <div class="contact-item-new">
+                            <div class="ci-icon">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+                                    <circle cx="12" cy="9" r="2.5" />
+                                </svg>
+                            </div>
+                            <div class="ci-body">
+                                <div class="ci-label">Lokasi</div>
+                                <div class="ci-value">Petukangan, Jakarta Selatan<br><span>Indonesia</span></div>
+                            </div>
+                        </div>
+                        <div class="contact-item-new">
+                            <div class="ci-icon">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                                    <path d="M3 7l9 6 9-6" />
+                                </svg>
+                            </div>
+                            <div class="ci-body">
+                                <div class="ci-label">Alamat Email</div>
+                                <div class="ci-value"><a href="mailto:rizkymaulanaa712@gmail.com">rizkymaulanaa712@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-item-new">
+                            <div class="ci-icon">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                                </svg>
+                            </div>
+                            <div class="ci-body">
+                                <div class="ci-label">Telepon / WhatsApp</div>
+                                <div class="ci-value"><a href="https://wa.me/6285714373007">+62 857 1437 3007</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="contact-hours-card">
+                        <div class="hours-header">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 6v6l4 2" />
+                            </svg>
+                            <span>Jam Operasional</span>
+                        </div>
+                        <div class="hours-row"><span>Senin – Sabtu</span><span>09:00 – 18:00</span></div>
+                        <div class="hours-row closed"><span>Minggu</span><span>Tutup</span></div>
+                    </div>
+
+
+                    <a href="https://wa.me/6285714373007?text=Halo%20SEGARIZ%20ARCH,%20saya%20tertarik%20dengan%20layanan%20arsitektur%20Anda"
+                        target="_blank" rel="noopener" class="contact-wa-cta">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                        </svg>
+                        <span>Konsultasi via WhatsApp</span>
+                    </a>
+                </div>
+
+                <div class="contact-form-wrapper" data-animate>
+                    <form class="contact-form" id="contactForm">
+                        <div class="contact-form-header">
+                            <div class="cfh-label">Kirim Pesan</div>
+                            <div class="cfh-line"></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nama Lengkap</label>
+                                <input type="text" name="name" id="name" placeholder="Nama lengkap Anda" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Alamat Email</label>
+                                <input type="email" name="email" id="email" placeholder="email@anda.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Nomor Telepon</label>
+                                <input type="tel" name="phone" id="phone" placeholder="+62 ...">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subjek</label>
+                                <input type="text" name="subject" id="subject" placeholder="Pertanyaan proyek" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan Anda</label>
+                            <textarea name="message" id="message" rows="6"
+                                placeholder="Ceritakan tentang proyek, linimasa, dan visi Anda..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Kirim Pesan</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                            </svg>
+                        </button>
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="portfolio-divider"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-top-rule"></div>
+
+        <div class="container">
+
+            <div class="footer-body">
+
+                <div class="footer-brand-col">
+                    <div class="footer-logo-mark">
+                        <span class="flm-main">SEGARIZ</span>
+                        <span class="flm-sub">ARCH</span>
+                    </div>
+                    <p class="footer-tagline">Menciptakan keunggulan arsitektur yang teruji oleh waktu, di mana setiap
+                        garis memiliki makna.</p>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/segarizarch" class="social-link" aria-label="Instagram"
+                            target="_blank" rel="noopener">
+                            <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor">
+                                <rect x="2" y="2" width="16" height="16" rx="4" stroke="currentColor" fill="none"
+                                    stroke-width="2" />
+                                <circle cx="10" cy="10" r="3" stroke="currentColor" fill="none" stroke-width="2" />
+                                <circle cx="15" cy="5" r="1" fill="currentColor" />
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/company/segarizarch" class="social-link" aria-label="LinkedIn"
+                            target="_blank" rel="noopener">
+                            <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor">
+                                <path
+                                    d="M16 2H4a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2V4a2 2 0 00-2-2zM7 15H5V8h2v7zM6 7a1 1 0 110-2 1 1 0 010 2zm9 8h-2v-3.5c0-2-3-1.85-3 0V15H8V8h2v1.15c1.05-1.95 5-2.1 5 1.87V15z" />
+                            </svg>
+                        </a>
+                        <a href="https://behance.net/segarizarch" class="social-link" aria-label="Behance"
+                            target="_blank" rel="noopener">
+                            <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor">
+                                <path
+                                    d="M3 5h4c2 0 3 1 3 2.5S9 10 7 10H3V5zm0 7h5c2 0 3.5 1 3.5 3S10 18 8 18H3v-6zm10-5h4v1h-4V7zm0 3h4c0 2-1 3-2 3s-2-1-2-3z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-nav-cols">
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">Navigasi</h4>
+                        <ul>
+                            <li><a href="#home">Beranda</a></li>
+                            <li><a href="#about">Tentang</a></li>
+                            <li><a href="#portfolio-independent">Proyek Independen</a></li>
+                            <li><a href="#portfolio-academic">Proyek Akademik</a></li>
+                            <li><a href="#services">Layanan</a></li>
+                            <li><a href="#contact">Kontak</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">Layanan</h4>
+                        <ul>
+                            <li><a href="#services">Arsitektur</a></li>
+                            <li><a href="#services">Desain Interior</a></li>
+                            <li><a href="#services">Lanskap</a></li>
+                            <li><a href="#services">Konsultasi</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col footer-col--newsletter">
+                        <h4 class="footer-col-title">Buletin</h4>
+                        <p class="footer-newsletter-desc">Ikuti perkembangan proyek terbaru dan wawasan desain kami.</p>
+                        <div class="newsletter-form">
+                            <input type="email" placeholder="email@anda.com" aria-label="Email untuk buletin">
+                            <button type="button" aria-label="Berlangganan">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copy">&copy; 2025 SEGARIZ ARCH. Hak cipta dilindungi.</p>
+                <div class="footer-bottom-links">
+                    <a href="#privacy">Kebijakan Privasi</a>
+                    <span class="footer-bottom-sep">·</span>
+                    <a href="#terms">Syarat & Ketentuan</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile detail panel (shown on small screens) -->
+    <div class="mob-panel" id="mobPanel" aria-modal="true" role="dialog">
+
+        <div class="mob-topbar">
+            <button class="mob-close" id="mobClose" aria-label="Tutup">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+                </svg>
+            </button>
+            <div class="mob-topbar-title">
+                <span class="mob-topbar-cat" id="mobTopCat"></span>
+                <span class="mob-topbar-name" id="mobTopName"></span>
+            </div>
+            <button class="mob-share-icon" id="mobShareBtn" aria-label="Bagikan">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round">
+                    <path
+                        d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+                </svg>
+            </button>
+        </div>
+
+        <div class="mob-hero" id="mobHero">
+            <img class="mob-hero-img" id="mobPhotoImg" src="" alt="">
+            <div class="mob-hero-gradient"></div>
+            <!-- counter badge -->
+            <div class="mob-img-counter">
+                <span id="mobCurrent">1</span><span class="mob-counter-sep"> / </span><span id="mobTotal">1</span>
+            </div>
+        </div>
+
+        <div class="mob-tabstrip" id="mobTabstrip"></div>
+
+        <div class="mob-info" id="mobInfo">
+
+
+            <div class="mob-info-head">
+                <div class="mob-info-left">
+                    <span class="mob-tag" id="mobCat"></span>
+                    <h2 class="mob-title" id="mobTitle"></h2>
+                </div>
+            </div>
+
+            <div class="mob-specs">
+                <div class="mob-spec-item">
+                    <span class="mob-spec-label">Lokasi</span>
+                    <span class="mob-spec-value" id="mobMetaLocation">—</span>
+                </div>
+                <div class="mob-spec-sep"></div>
+                <div class="mob-spec-item">
+                    <span class="mob-spec-label">Tahun</span>
+                    <span class="mob-spec-value" id="mobMetaYear">—</span>
+                </div>
+                <div class="mob-spec-sep"></div>
+                <div class="mob-spec-item">
+                    <span class="mob-spec-label">Foto</span>
+                    <span class="mob-spec-value" id="mobMetaPhotos">—</span>
+                </div>
+            </div>
+
+            <div class="mob-gold-line"></div>
+
+            <p class="mob-desc" id="mobDesc"></p>
+
+            <div style="height: 80px;"></div>
+        </div>
+
+        <div class="mob-cta-bar">
+            <a href="https://wa.me/6285714373007?text=Halo%20SEGARIZ%20ARCH,%20saya%20tertarik%20dengan%20proyek%20ini"
+                target="_blank" rel="noopener" class="mob-cta-wa">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                </svg>
+                Konsultasi Gratis
+            </a>
+        </div>
+
+        <div id="mobDots" style="display:none"></div>
+    </div>
+
+    <a href="https://wa.me/6285714373007?text=Halo%20SEGARIZ%20ARCH,%20saya%20tertarik%20dengan%20layanan%20arsitektur%20Anda"
+        class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat via WhatsApp">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+        <span class="wa-label">Kontak</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
